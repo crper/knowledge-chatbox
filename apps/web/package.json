@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.4.1",
-    "@embedpdf/react-pdf-viewer": "^2.14.1",
+    "@embedpdf/react-pdf-viewer": "^2.14.2",
     "@fontsource-variable/geist": "^5.2.8",
     "@streamdown/cjk": "^1.0.3",
     "@streamdown/code": "^1.1.1",
